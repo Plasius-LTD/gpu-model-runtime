@@ -9,6 +9,20 @@ The format is based on **[Keep a Changelog](https://keepachangelog.com/en/1.1.0/
 
 ## [Unreleased]
 
+- **Added**
+  - (placeholder)
+
+- **Changed**
+  - (placeholder)
+
+- **Fixed**
+  - (placeholder)
+
+- **Security**
+  - (placeholder)
+
+## [0.4.4] - 2026-12-06
+
 - Refresh npm dependency lockfile to current supported stable versions (weekly maintenance, 2026-12-06). Refresh published Plasius package baselines after upstream releases.
 
 - **Added**
@@ -579,7 +593,7 @@ The format is based on **[Keep a Changelog](https://keepachangelog.com/en/1.1.0/
 
 ---
 
-[Unreleased]: https://github.com/Plasius-LTD/gpu-model-runtime/compare/v0.4.3...HEAD
+[Unreleased]: https://github.com/Plasius-LTD/gpu-model-runtime/compare/v0.4.4...HEAD
 [1.0.0]: https://github.com/Plasius-LTD/schema/releases/tag/v1.0.0
 [1.0.13]: https://github.com/Plasius-LTD/schema/releases/tag/v1.0.13
 [1.0.17]: https://github.com/Plasius-LTD/schema/releases/tag/v1.0.17
@@ -628,3 +642,4 @@ The format is based on **[Keep a Changelog](https://keepachangelog.com/en/1.1.0/
 [0.4.1]: https://github.com/Plasius-LTD/gpu-model-runtime/releases/tag/v0.4.1
 [0.4.2]: https://github.com/Plasius-LTD/gpu-model-runtime/releases/tag/v0.4.2
 [0.4.3]: https://github.com/Plasius-LTD/gpu-model-runtime/releases/tag/v0.4.3
+[0.4.4]: https://github.com/Plasius-LTD/gpu-model-runtime/releases/tag/v0.4.4
