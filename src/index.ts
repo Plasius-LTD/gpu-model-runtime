@@ -17,3 +17,5 @@ export * from "./model-residency.js";
 export { ModelResourceTooLargeError } from "./bytes.js";
 
 export * from "./package-load.js";
+
+export * from "./visual-lod.js";
